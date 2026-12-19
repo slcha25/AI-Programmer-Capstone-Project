@@ -33,7 +33,7 @@ The goal of the program is to give a strong foundation for AI programming:
 
 ---
 
-## What I Learned, in Order
+## What I Learned
 
 ### Part 1: Introduction to Python for AI Programmers
 
