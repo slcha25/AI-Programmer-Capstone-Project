@@ -1,6 +1,6 @@
 # AWS AI Programmer: Learning Journey and Projects
 
-This repository holds the two projects I built in the Udacity **Future AWS AI Programmer** program (nd915):
+This repository holds the two projects I built in the Udacity **Future AWS AI Programmer** program :
 
 1. **Pet Image Classifier**: uses pre-trained image models to tell dogs from other things and to name the dog breed.
 2. **SentimentScope**: a transformer model I trained from scratch to decide whether a movie review is positive or negative.
